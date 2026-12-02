@@ -1,3 +1,5 @@
+<p align="center"><b>Building a product on this template?</b> <a href="https://www.wednesday.is/mcp/?utm_source=github&utm_medium=alfred-in-ios-template">Alfred</a>, the free AI Wednesday used to grow its own products, plugs into Claude Code, Cursor or Codex and gets your product live, paying and growing. <a href="https://github.com/wednesday-solutions/alfred">See what it does →</a></p>
+
 <div>
     <a href="https://www.wednesday.is?utm_source=gthb&utm_medium=repo&utm_campaign=serverless" align="left" style="margin-left: 0;">
         <img src="https://uploads-ssl.webflow.com/5ee36ce1473112550f1e1739/5f5879492fafecdb3e5b0e75_wednesday_logo.svg">
